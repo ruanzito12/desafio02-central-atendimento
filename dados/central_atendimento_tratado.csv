@@ -1,0 +1,501 @@
+id_atendimento,data,canal,motivo,turno,tempo_atendimento_min,resolvido_no_contato,nota_cliente,tempo_min_limpo,dia_semana,sem_nota
+1,2026-09-01,Telefone,Entrega,Tarde,20.3,Sim,4.0,20.3,Terça,False
+2,2026-09-01,Telefone,Cobrança,Noite,14.3,Sim,5.0,14.3,Terça,False
+3,2026-09-01,Telefone,Troca/Devolução,Noite,22.0,Sim,4.0,22.0,Terça,False
+4,2026-09-01,Chat,Troca/Devolução,Manhã,9.1,Sim,4.0,9.1,Terça,False
+5,2026-09-01,Telefone,Entrega,Manhã,17.4,Não,5.0,17.4,Terça,False
+6,2026-09-01,Chat,Dúvida sobre produto,Noite,17.5,Não,4.0,17.5,Terça,False
+7,2026-09-01,Chat,Cancelamento,Tarde,13.3,Não,5.0,13.3,Terça,False
+8,2026-09-01,Telefone,Dúvida sobre produto,Manhã,16.7,Sim,4.0,16.7,Terça,False
+9,2026-09-02,Chat,Entrega,Manhã,22.1,Sim,3.0,22.1,Quarta,False
+10,2026-09-02,Telefone,Troca/Devolução,Manhã,19.1,Sim,,19.1,Quarta,True
+11,2026-09-02,Chat,Cobrança,Tarde,9.8,Sim,5.0,9.8,Quarta,False
+12,2026-09-02,Telefone,Entrega,Manhã,15.5,Não,3.0,15.5,Quarta,False
+13,2026-09-02,Telefone,Troca/Devolução,Manhã,19.2,Sim,5.0,19.2,Quarta,False
+14,2026-09-02,Telefone,Entrega,Noite,14.4,Sim,5.0,14.4,Quarta,False
+15,2026-09-02,Chat,Entrega,Manhã,10.9,Sim,3.0,10.9,Quarta,False
+16,2026-09-02,Chat,Dúvida sobre produto,Noite,20.1,Sim,4.0,20.1,Quarta,False
+17,2026-09-02,Telefone,Dúvida sobre produto,Manhã,19.1,Sim,3.0,19.1,Quarta,False
+18,2026-09-03,Chat,Entrega,Manhã,11.2,Não,,11.2,Quinta,True
+19,2026-09-03,Telefone,Entrega,Noite,13.3,Sim,4.0,13.3,Quinta,False
+20,2026-09-03,Telefone,Dúvida sobre produto,Manhã,16.8,Não,4.0,16.8,Quinta,False
+21,2026-09-03,Chat,Cancelamento,Manhã,17.5,Não,4.0,17.5,Quinta,False
+22,2026-09-03,Chat,Troca/Devolução,Noite,13.9,Sim,5.0,13.9,Quinta,False
+23,2026-09-03,Telefone,Cobrança,Tarde,21.3,Sim,4.0,21.3,Quinta,False
+24,2026-09-03,Chat,Cobrança,Tarde,12.9,Sim,5.0,12.9,Quinta,False
+25,2026-09-03,Chat,Cobrança,Tarde,9.6,Sim,5.0,9.6,Quinta,False
+26,2026-09-03,Chat,Cobrança,Tarde,18.4,Não,4.0,18.4,Quinta,False
+27,2026-09-03,Telefone,Entrega,Tarde,18.9,Sim,,18.9,Quinta,True
+28,2026-09-03,Telefone,Entrega,Tarde,21.7,Sim,4.0,21.7,Quinta,False
+29,2026-09-03,Telefone,Troca/Devolução,Manhã,22.4,Sim,4.0,22.4,Quinta,False
+30,2026-09-03,Chat,Cobrança,Tarde,18.5,Não,4.0,18.5,Quinta,False
+31,2026-09-03,Chat,Cobrança,Noite,15.1,Sim,,15.1,Quinta,True
+32,2026-09-04,Telefone,Cobrança,Manhã,22.0,Sim,4.0,22.0,Sexta,False
+33,2026-09-04,Chat,Cobrança,Tarde,22.6,Não,4.0,22.6,Sexta,False
+34,2026-09-04,Telefone,Entrega,Manhã,25.4,Sim,,25.4,Sexta,True
+35,2026-09-04,Chat,Entrega,Manhã,21.0,Não,5.0,21.0,Sexta,False
+36,2026-09-04,Chat,Cobrança,Manhã,12.7,Não,4.0,12.7,Sexta,False
+37,2026-09-05,Chat,Cancelamento,Manhã,18.1,Sim,,18.1,Sábado,True
+38,2026-09-05,Chat,Dúvida sobre produto,Tarde,17.8,Não,5.0,17.8,Sábado,False
+39,2026-09-05,Chat,Cancelamento,Manhã,22.6,Não,,22.6,Sábado,True
+40,2026-09-05,Telefone,Cobrança,Tarde,27.7,Sim,4.0,27.7,Sábado,False
+41,2026-09-05,Telefone,Dúvida sobre produto,Noite,18.7,Sim,5.0,18.7,Sábado,False
+42,2026-09-05,Chat,Dúvida sobre produto,Noite,19.7,Não,4.0,19.7,Sábado,False
+43,2026-09-05,Chat,Dúvida sobre produto,Manhã,10.5,Sim,5.0,10.5,Sábado,False
+44,2026-09-05,Telefone,Troca/Devolução,Manhã,24.6,Sim,4.0,24.6,Sábado,False
+45,2026-09-06,Chat,Troca/Devolução,Noite,10.4,Sim,5.0,10.4,Domingo,False
+46,2026-09-06,Chat,Dúvida sobre produto,Manhã,18.2,Não,,18.2,Domingo,True
+47,2026-09-06,Telefone,Dúvida sobre produto,Noite,21.8,Sim,4.0,21.8,Domingo,False
+48,2026-09-06,Chat,Cobrança,Tarde,14.5,Sim,4.0,14.5,Domingo,False
+49,2026-09-06,Chat,Entrega,Tarde,9.5,Sim,4.0,9.5,Domingo,False
+50,2026-09-06,Chat,Dúvida sobre produto,Manhã,17.7,Sim,5.0,17.7,Domingo,False
+51,2026-09-06,Telefone,Cancelamento,Noite,,Sim,3.0,,Domingo,False
+52,2026-09-06,Telefone,Cobrança,Noite,20.7,Sim,3.0,20.7,Domingo,False
+53,2026-09-07,Telefone,Cobrança,Noite,19.4,Sim,4.0,19.4,Segunda,False
+54,2026-09-07,Chat,Dúvida sobre produto,Noite,22.4,Não,4.0,22.4,Segunda,False
+55,2026-09-07,Telefone,Cobrança,Manhã,20.8,Não,5.0,20.8,Segunda,False
+56,2026-09-07,Chat,Cancelamento,Noite,21.6,Não,4.0,21.6,Segunda,False
+57,2026-09-07,Chat,Cancelamento,Noite,16.2,Sim,4.0,16.2,Segunda,False
+58,2026-09-07,Telefone,Entrega,Manhã,17.6,Sim,4.0,17.6,Segunda,False
+59,2026-09-07,Chat,Dúvida sobre produto,Noite,7.0,Sim,,7.0,Segunda,True
+60,2026-09-07,Chat,Troca/Devolução,Tarde,10.1,Sim,3.0,10.1,Segunda,False
+61,2026-09-07,Chat,Entrega,Manhã,15.9,Não,5.0,15.9,Segunda,False
+62,2026-09-07,Chat,Cobrança,Tarde,12.0,Sim,5.0,12.0,Segunda,False
+63,2026-09-07,Chat,Entrega,Tarde,6.8,Sim,5.0,6.8,Segunda,False
+64,2026-09-07,Telefone,Entrega,Tarde,27.3,Não,5.0,27.3,Segunda,False
+65,2026-09-07,Telefone,Cancelamento,Manhã,28.6,Sim,4.0,28.6,Segunda,False
+66,2026-09-08,Telefone,Troca/Devolução,Noite,12.7,Não,5.0,12.7,Terça,False
+67,2026-09-08,Telefone,Troca/Devolução,Tarde,25.2,Sim,4.0,25.2,Terça,False
+68,2026-09-08,Chat,Cancelamento,Manhã,19.8,Não,5.0,19.8,Terça,False
+69,2026-09-08,Chat,Troca/Devolução,Tarde,21.2,Não,5.0,21.2,Terça,False
+70,2026-09-08,Chat,Cobrança,Tarde,12.1,Sim,3.0,12.1,Terça,False
+71,2026-09-09,Telefone,Troca/Devolução,Manhã,19.4,Sim,4.0,19.4,Quarta,False
+72,2026-09-09,Chat,Cancelamento,Noite,17.7,Sim,4.0,17.7,Quarta,False
+73,2026-09-09,Telefone,Dúvida sobre produto,Noite,21.7,Sim,4.0,21.7,Quarta,False
+74,2026-09-09,Chat,Dúvida sobre produto,Tarde,5.3,Sim,5.0,5.3,Quarta,False
+75,2026-09-09,Telefone,Cobrança,Noite,26.5,Sim,3.0,26.5,Quarta,False
+76,2026-09-09,Telefone,Troca/Devolução,Tarde,19.4,Sim,5.0,19.4,Quarta,False
+77,2026-09-10,Chat,Entrega,Tarde,9.2,Sim,5.0,9.2,Quinta,False
+78,2026-09-10,Telefone,Cobrança,Tarde,18.7,Sim,5.0,18.7,Quinta,False
+79,2026-09-10,Chat,Cancelamento,Tarde,23.4,Sim,,23.4,Quinta,True
+80,2026-09-10,Chat,Entrega,Tarde,12.8,Não,5.0,12.8,Quinta,False
+81,2026-09-10,Telefone,Cancelamento,Noite,22.6,Sim,4.0,22.6,Quinta,False
+82,2026-09-10,Chat,Cobrança,Tarde,5.9,Sim,4.0,5.9,Quinta,False
+83,2026-09-10,Telefone,Cancelamento,Noite,9.1,Não,,9.1,Quinta,True
+84,2026-09-10,Chat,Dúvida sobre produto,Tarde,13.3,Sim,5.0,13.3,Quinta,False
+85,2026-09-10,Telefone,Entrega,Tarde,13.8,Sim,5.0,13.8,Quinta,False
+86,2026-09-10,Telefone,Entrega,Manhã,15.9,Não,4.0,15.9,Quinta,False
+87,2026-09-11,Chat,Troca/Devolução,Manhã,15.7,Sim,3.0,15.7,Sexta,False
+88,2026-09-11,Chat,Dúvida sobre produto,Tarde,13.2,Sim,3.0,13.2,Sexta,False
+89,2026-09-11,Chat,Cancelamento,Manhã,10.6,Não,4.0,10.6,Sexta,False
+90,2026-09-11,Chat,Cobrança,Manhã,13.6,Não,3.0,13.6,Sexta,False
+91,2026-09-11,Telefone,Dúvida sobre produto,Manhã,12.5,Sim,5.0,12.5,Sexta,False
+92,2026-09-11,Chat,Cancelamento,Noite,16.5,Não,4.0,16.5,Sexta,False
+93,2026-09-12,Telefone,Dúvida sobre produto,Tarde,28.1,Sim,3.0,28.1,Sábado,False
+94,2026-09-12,Chat,Dúvida sobre produto,Tarde,8.4,Sim,5.0,8.4,Sábado,False
+95,2026-09-12,Chat,Cobrança,Tarde,11.8,Sim,5.0,11.8,Sábado,False
+96,2026-09-12,Telefone,Cobrança,Manhã,11.3,Não,4.0,11.3,Sábado,False
+97,2026-09-12,Chat,Entrega,Manhã,6.5,Não,5.0,6.5,Sábado,False
+98,2026-09-12,Chat,Cobrança,Manhã,17.5,Não,4.0,17.5,Sábado,False
+99,2026-09-12,Chat,Entrega,Manhã,8.1,Não,,8.1,Sábado,True
+100,2026-09-12,Telefone,Cobrança,Noite,19.9,Sim,5.0,19.9,Sábado,False
+101,2026-09-12,Chat,Entrega,Tarde,20.2,Sim,4.0,20.2,Sábado,False
+102,2026-09-13,Telefone,Troca/Devolução,Noite,20.5,Sim,5.0,20.5,Domingo,False
+103,2026-09-13,Chat,Dúvida sobre produto,Manhã,8.2,Sim,4.0,8.2,Domingo,False
+104,2026-09-13,Telefone,Troca/Devolução,Tarde,11.1,Sim,4.0,11.1,Domingo,False
+105,2026-09-13,Telefone,Cobrança,Tarde,12.1,Sim,4.0,12.1,Domingo,False
+106,2026-09-13,Chat,Cobrança,Noite,21.8,Não,3.0,21.8,Domingo,False
+107,2026-09-13,Chat,Cobrança,Tarde,8.9,Sim,4.0,8.9,Domingo,False
+108,2026-09-14,Chat,Dúvida sobre produto,Noite,16.6,Não,4.0,16.6,Segunda,False
+109,2026-09-14,Chat,Dúvida sobre produto,Tarde,10.2,Não,4.0,10.2,Segunda,False
+110,2026-09-14,Telefone,Dúvida sobre produto,Noite,17.4,Sim,3.0,17.4,Segunda,False
+111,2026-09-14,Telefone,Dúvida sobre produto,Tarde,19.4,Não,4.0,19.4,Segunda,False
+112,2026-09-14,Telefone,Cobrança,Tarde,21.0,Sim,4.0,21.0,Segunda,False
+113,2026-09-14,Chat,Dúvida sobre produto,Tarde,13.3,Sim,,13.3,Segunda,True
+114,2026-09-14,Telefone,Dúvida sobre produto,Tarde,21.6,Sim,4.0,21.6,Segunda,False
+115,2026-09-14,Chat,Entrega,Manhã,9.3,Sim,4.0,9.3,Segunda,False
+116,2026-09-14,Chat,Cancelamento,Tarde,18.0,Sim,,18.0,Segunda,True
+117,2026-09-14,Telefone,Dúvida sobre produto,Manhã,14.9,Sim,,14.9,Segunda,True
+118,2026-09-14,Telefone,Dúvida sobre produto,Tarde,26.0,Sim,3.0,26.0,Segunda,False
+119,2026-09-15,Chat,Cancelamento,Tarde,17.9,Não,3.0,17.9,Terça,False
+120,2026-09-15,Telefone,Dúvida sobre produto,Noite,20.2,Sim,4.0,20.2,Terça,False
+121,2026-09-15,Chat,Cancelamento,Manhã,16.9,Sim,3.0,16.9,Terça,False
+122,2026-09-15,Chat,Entrega,Noite,9.5,Sim,5.0,9.5,Terça,False
+123,2026-09-15,Chat,Entrega,Tarde,16.8,Sim,4.0,16.8,Terça,False
+124,2026-09-15,Chat,Entrega,Tarde,17.6,Não,4.0,17.6,Terça,False
+125,2026-09-15,Telefone,Dúvida sobre produto,Tarde,16.7,Sim,5.0,16.7,Terça,False
+126,2026-09-15,Chat,Cobrança,Noite,24.0,Sim,5.0,24.0,Terça,False
+127,2026-09-15,Telefone,Dúvida sobre produto,Tarde,19.4,Sim,,19.4,Terça,True
+128,2026-09-15,Telefone,Dúvida sobre produto,Tarde,26.7,Sim,5.0,26.7,Terça,False
+129,2026-09-15,Chat,Dúvida sobre produto,Manhã,13.7,Sim,3.0,13.7,Terça,False
+130,2026-09-15,Chat,Cobrança,Tarde,19.5,Sim,5.0,19.5,Terça,False
+131,2026-09-16,Chat,Entrega,Tarde,13.0,Sim,4.0,13.0,Quarta,False
+132,2026-09-16,Chat,Entrega,Tarde,5.7,Sim,5.0,5.7,Quarta,False
+133,2026-09-16,Chat,Troca/Devolução,Tarde,17.6,Sim,3.0,17.6,Quarta,False
+134,2026-09-16,Telefone,Cobrança,Noite,8.9,Sim,4.0,8.9,Quarta,False
+135,2026-09-16,Chat,Cobrança,Tarde,22.7,Sim,3.0,22.7,Quarta,False
+136,2026-09-16,Chat,Dúvida sobre produto,Tarde,6.9,Sim,5.0,6.9,Quarta,False
+137,2026-09-16,Telefone,Entrega,Manhã,13.9,Sim,5.0,13.9,Quarta,False
+138,2026-09-16,Chat,Troca/Devolução,Manhã,10.4,Não,4.0,10.4,Quarta,False
+139,2026-09-16,Chat,Entrega,Tarde,14.2,Sim,5.0,14.2,Quarta,False
+140,2026-09-16,Chat,Cobrança,Tarde,10.2,Sim,3.0,10.2,Quarta,False
+141,2026-09-16,Telefone,Cancelamento,Manhã,14.5,Sim,3.0,14.5,Quarta,False
+142,2026-09-17,Telefone,Entrega,Manhã,12.5,Sim,5.0,12.5,Quinta,False
+143,2026-09-17,Telefone,Troca/Devolução,Noite,9.0,Sim,5.0,9.0,Quinta,False
+144,2026-09-17,Chat,Cobrança,Manhã,11.5,Sim,4.0,11.5,Quinta,False
+145,2026-09-17,Chat,Entrega,Manhã,15.6,Sim,4.0,15.6,Quinta,False
+146,2026-09-17,Telefone,Entrega,Tarde,18.1,Sim,4.0,18.1,Quinta,False
+147,2026-09-17,Chat,Troca/Devolução,Tarde,18.9,Sim,4.0,18.9,Quinta,False
+148,2026-09-17,Chat,Dúvida sobre produto,Noite,14.5,Sim,4.0,14.5,Quinta,False
+149,2026-09-18,Chat,Troca/Devolução,Noite,14.8,Não,5.0,14.8,Sexta,False
+150,2026-09-18,Chat,Dúvida sobre produto,Noite,6.8,Sim,4.0,6.8,Sexta,False
+151,2026-09-18,Telefone,Entrega,Noite,24.0,Sim,4.0,24.0,Sexta,False
+152,2026-09-18,Chat,Entrega,Tarde,18.7,Sim,3.0,18.7,Sexta,False
+153,2026-09-18,Chat,Entrega,Noite,16.0,Sim,4.0,16.0,Sexta,False
+154,2026-09-18,Telefone,Entrega,Manhã,22.2,Sim,4.0,22.2,Sexta,False
+155,2026-09-18,Chat,Cobrança,Noite,8.6,Sim,5.0,8.6,Sexta,False
+156,2026-09-18,Chat,Dúvida sobre produto,Tarde,5.0,Sim,5.0,5.0,Sexta,False
+157,2026-09-19,Telefone,Cancelamento,Manhã,28.7,Sim,5.0,28.7,Sábado,False
+158,2026-09-19,Telefone,Cobrança,Noite,30.7,Sim,3.0,30.7,Sábado,False
+159,2026-09-19,Telefone,Dúvida sobre produto,Noite,9.5,Sim,5.0,9.5,Sábado,False
+160,2026-09-19,Telefone,Cobrança,Noite,18.0,Sim,4.0,18.0,Sábado,False
+161,2026-09-19,Chat,Entrega,Manhã,15.5,Sim,5.0,15.5,Sábado,False
+162,2026-09-19,Telefone,Entrega,Tarde,15.6,Sim,5.0,15.6,Sábado,False
+163,2026-09-19,Chat,Troca/Devolução,Tarde,3.2,Sim,5.0,3.2,Sábado,False
+164,2026-09-19,Telefone,Cancelamento,Tarde,21.9,Sim,4.0,21.9,Sábado,False
+165,2026-09-20,Telefone,Cobrança,Manhã,11.3,Sim,4.0,11.3,Domingo,False
+166,2026-09-20,Chat,Entrega,Manhã,9.8,Sim,4.0,9.8,Domingo,False
+167,2026-09-20,Telefone,Dúvida sobre produto,Tarde,9.4,Sim,5.0,9.4,Domingo,False
+168,2026-09-20,Chat,Entrega,Tarde,3.1,Sim,5.0,3.1,Domingo,False
+169,2026-09-20,Telefone,Cancelamento,Tarde,25.5,Sim,,25.5,Domingo,True
+170,2026-09-20,Chat,Cancelamento,Manhã,14.1,Não,,14.1,Domingo,True
+171,2026-09-20,Chat,Dúvida sobre produto,Tarde,20.2,Sim,4.0,20.2,Domingo,False
+172,2026-09-20,Telefone,Dúvida sobre produto,Tarde,19.8,Não,,19.8,Domingo,True
+173,2026-09-21,Telefone,Troca/Devolução,Tarde,12.7,Sim,5.0,12.7,Segunda,False
+174,2026-09-21,Telefone,Entrega,Manhã,9.0,Sim,5.0,9.0,Segunda,False
+175,2026-09-21,Telefone,Entrega,Noite,10.3,Sim,5.0,10.3,Segunda,False
+176,2026-09-21,Chat,Cobrança,Tarde,5.4,Sim,,5.4,Segunda,True
+177,2026-09-21,Chat,Dúvida sobre produto,Tarde,17.7,Sim,4.0,17.7,Segunda,False
+178,2026-09-21,Chat,Dúvida sobre produto,Tarde,20.4,Sim,5.0,20.4,Segunda,False
+179,2026-09-22,Chat,Entrega,Tarde,15.5,Sim,4.0,15.5,Terça,False
+180,2026-09-22,Chat,Cobrança,Manhã,19.4,Sim,4.0,19.4,Terça,False
+181,2026-09-22,Chat,Entrega,Noite,9.4,Sim,4.0,9.4,Terça,False
+182,2026-09-22,Telefone,Cobrança,Noite,21.0,Sim,3.0,21.0,Terça,False
+183,2026-09-22,Telefone,Entrega,Manhã,10.0,Sim,4.0,10.0,Terça,False
+184,2026-09-22,Telefone,Dúvida sobre produto,Tarde,17.3,Não,5.0,17.3,Terça,False
+185,2026-09-22,Telefone,Cancelamento,Manhã,18.2,Sim,4.0,18.2,Terça,False
+186,2026-09-22,Chat,Dúvida sobre produto,Tarde,16.3,Não,5.0,16.3,Terça,False
+187,2026-09-23,Chat,Entrega,Noite,12.4,Sim,5.0,12.4,Quarta,False
+188,2026-09-23,Telefone,Entrega,Tarde,24.8,Não,3.0,24.8,Quarta,False
+189,2026-09-23,Telefone,Cobrança,Manhã,27.9,Sim,4.0,27.9,Quarta,False
+190,2026-09-23,Chat,Troca/Devolução,Tarde,14.5,Sim,5.0,14.5,Quarta,False
+191,2026-09-23,Telefone,Cancelamento,Tarde,19.0,Sim,4.0,19.0,Quarta,False
+192,2026-09-23,Telefone,Entrega,Noite,15.6,Sim,,15.6,Quarta,True
+193,2026-09-23,Telefone,Entrega,Noite,27.6,Sim,3.0,27.6,Quarta,False
+194,2026-09-23,Chat,Dúvida sobre produto,Noite,8.5,Sim,,8.5,Quarta,True
+195,2026-09-23,Telefone,Entrega,Manhã,16.8,Sim,5.0,16.8,Quarta,False
+196,2026-09-23,Telefone,Cancelamento,Tarde,22.2,Sim,4.0,22.2,Quarta,False
+197,2026-09-23,Telefone,Cobrança,Manhã,23.9,Sim,4.0,23.9,Quarta,False
+198,2026-09-24,Chat,Dúvida sobre produto,Tarde,12.7,Não,5.0,12.7,Quinta,False
+199,2026-09-24,Chat,Entrega,Tarde,17.1,Sim,4.0,17.1,Quinta,False
+200,2026-09-24,Telefone,Entrega,Noite,16.7,Sim,,16.7,Quinta,True
+201,2026-09-25,Telefone,Entrega,Manhã,16.8,Sim,3.0,16.8,Sexta,False
+202,2026-09-25,Chat,Troca/Devolução,Manhã,7.6,Não,5.0,7.6,Sexta,False
+203,2026-09-25,Chat,Cobrança,Manhã,12.7,Sim,,12.7,Sexta,True
+204,2026-09-25,Telefone,Troca/Devolução,Manhã,25.0,Sim,4.0,25.0,Sexta,False
+205,2026-09-25,Telefone,Troca/Devolução,Manhã,16.3,Sim,4.0,16.3,Sexta,False
+206,2026-09-26,Chat,Cobrança,Manhã,10.3,Sim,,10.3,Sábado,True
+207,2026-09-26,Chat,Cobrança,Noite,15.9,Sim,4.0,15.9,Sábado,False
+208,2026-09-26,Telefone,Troca/Devolução,Noite,11.8,Sim,,11.8,Sábado,True
+209,2026-09-26,Telefone,Cobrança,Manhã,16.7,Sim,,16.7,Sábado,True
+210,2026-09-26,Telefone,Troca/Devolução,Tarde,13.7,Sim,5.0,13.7,Sábado,False
+211,2026-09-26,Chat,Troca/Devolução,Manhã,13.3,Sim,4.0,13.3,Sábado,False
+212,2026-09-26,Chat,Troca/Devolução,Tarde,11.7,Sim,4.0,11.7,Sábado,False
+213,2026-09-26,Chat,Entrega,Noite,15.2,Sim,3.0,15.2,Sábado,False
+214,2026-09-26,Chat,Entrega,Manhã,2.4,Sim,5.0,2.4,Sábado,False
+215,2026-09-26,Telefone,Troca/Devolução,Tarde,17.0,Não,4.0,17.0,Sábado,False
+216,2026-09-27,Telefone,Dúvida sobre produto,Noite,26.8,Sim,5.0,26.8,Domingo,False
+217,2026-09-27,Chat,Dúvida sobre produto,Manhã,12.0,Sim,3.0,12.0,Domingo,False
+218,2026-09-27,Chat,Dúvida sobre produto,Manhã,19.3,Sim,3.0,19.3,Domingo,False
+219,2026-09-27,Chat,Troca/Devolução,Tarde,15.7,Sim,4.0,15.7,Domingo,False
+220,2026-09-27,Chat,Entrega,Noite,15.0,Sim,,15.0,Domingo,True
+221,2026-09-28,Chat,Troca/Devolução,Tarde,18.4,Não,3.0,18.4,Segunda,False
+222,2026-09-28,Telefone,Cancelamento,Tarde,20.9,Sim,4.0,20.9,Segunda,False
+223,2026-09-28,Chat,Dúvida sobre produto,Manhã,8.6,Sim,5.0,8.6,Segunda,False
+224,2026-09-28,Chat,Cobrança,Tarde,8.9,Sim,5.0,8.9,Segunda,False
+225,2026-09-28,Chat,Cancelamento,Tarde,9.6,Não,3.0,9.6,Segunda,False
+226,2026-09-28,Chat,Cobrança,Tarde,18.9,Sim,3.0,18.9,Segunda,False
+227,2026-09-28,Telefone,Cobrança,Noite,17.4,Sim,5.0,17.4,Segunda,False
+228,2026-09-28,Chat,Entrega,Tarde,18.7,Sim,4.0,18.7,Segunda,False
+229,2026-09-28,Chat,Entrega,Manhã,18.8,Não,3.0,18.8,Segunda,False
+230,2026-09-28,Chat,Cobrança,Tarde,13.4,Não,3.0,13.4,Segunda,False
+231,2026-09-29,Telefone,Cancelamento,Noite,19.2,Sim,5.0,19.2,Terça,False
+232,2026-09-29,Telefone,Cobrança,Tarde,19.2,Sim,4.0,19.2,Terça,False
+233,2026-09-29,Telefone,Cobrança,Tarde,16.3,Não,5.0,16.3,Terça,False
+234,2026-09-29,Chat,Entrega,Manhã,18.5,Sim,4.0,18.5,Terça,False
+235,2026-09-29,Telefone,Dúvida sobre produto,Tarde,16.0,Sim,5.0,16.0,Terça,False
+236,2026-09-29,Chat,Dúvida sobre produto,Noite,16.1,Sim,4.0,16.1,Terça,False
+237,2026-09-29,Chat,Cobrança,Tarde,18.4,Não,4.0,18.4,Terça,False
+238,2026-09-29,Chat,Cobrança,Noite,11.3,Sim,,11.3,Terça,True
+239,2026-09-29,Telefone,Cobrança,Manhã,13.4,Sim,4.0,13.4,Terça,False
+240,2026-09-30,Chat,Entrega,Tarde,18.2,Não,4.0,18.2,Quarta,False
+241,2026-09-30,Chat,Entrega,Manhã,8.1,Não,5.0,8.1,Quarta,False
+242,2026-09-30,Chat,Dúvida sobre produto,Tarde,,Não,5.0,,Quarta,False
+243,2026-09-30,Telefone,Entrega,Tarde,13.3,Sim,4.0,13.3,Quarta,False
+244,2026-09-30,Telefone,Dúvida sobre produto,Tarde,20.6,Sim,5.0,20.6,Quarta,False
+245,2026-09-30,Telefone,Dúvida sobre produto,Manhã,13.2,Não,5.0,13.2,Quarta,False
+246,2026-09-30,Chat,Entrega,Tarde,22.2,Não,4.0,22.2,Quarta,False
+247,2026-09-30,Chat,Dúvida sobre produto,Manhã,14.7,Não,4.0,14.7,Quarta,False
+248,2026-09-30,Chat,Troca/Devolução,Manhã,11.7,Não,3.0,11.7,Quarta,False
+249,2026-09-30,Chat,Cobrança,Tarde,12.9,Sim,5.0,12.9,Quarta,False
+250,2026-10-01,Chat,Cancelamento,Manhã,10.2,Não,,10.2,Quinta,True
+251,2026-10-01,Chat,Dúvida sobre produto,Tarde,2.0,Sim,3.0,2.0,Quinta,False
+252,2026-10-01,Telefone,Entrega,Tarde,19.1,Sim,3.0,19.1,Quinta,False
+253,2026-10-01,Telefone,Entrega,Noite,21.1,Não,4.0,21.1,Quinta,False
+254,2026-10-01,Chat,Entrega,Tarde,10.1,Sim,5.0,10.1,Quinta,False
+255,2026-10-01,Telefone,Dúvida sobre produto,Tarde,17.7,Sim,3.0,17.7,Quinta,False
+256,2026-10-01,Chat,Cobrança,Manhã,6.8,Sim,4.0,6.8,Quinta,False
+257,2026-10-01,Telefone,Entrega,Tarde,168.0,Sim,4.0,,Quinta,False
+258,2026-10-01,Telefone,Dúvida sobre produto,Tarde,24.3,Sim,4.0,24.3,Quinta,False
+259,2026-10-01,Telefone,Cobrança,Tarde,21.8,Sim,3.0,21.8,Quinta,False
+260,2026-10-01,Chat,Troca/Devolução,Noite,23.3,Não,4.0,23.3,Quinta,False
+261,2026-10-01,Telefone,Cobrança,Tarde,21.7,Sim,5.0,21.7,Quinta,False
+262,2026-10-02,Telefone,Entrega,Tarde,21.2,Sim,5.0,21.2,Sexta,False
+263,2026-10-02,Chat,Cobrança,Tarde,14.2,Não,4.0,14.2,Sexta,False
+264,2026-10-02,Telefone,Cancelamento,Tarde,16.2,Não,5.0,16.2,Sexta,False
+265,2026-10-02,Chat,Dúvida sobre produto,Manhã,6.8,Sim,4.0,6.8,Sexta,False
+266,2026-10-02,Telefone,Troca/Devolução,Tarde,17.5,Sim,3.0,17.5,Sexta,False
+267,2026-10-02,Telefone,Dúvida sobre produto,Tarde,20.4,Não,,20.4,Sexta,True
+268,2026-10-02,Chat,Entrega,Tarde,13.8,Sim,4.0,13.8,Sexta,False
+269,2026-10-02,Telefone,Cancelamento,Tarde,13.4,Não,4.0,13.4,Sexta,False
+270,2026-10-02,Telefone,Cancelamento,Tarde,11.9,Sim,5.0,11.9,Sexta,False
+271,2026-10-02,Chat,Dúvida sobre produto,Tarde,8.5,Sim,4.0,8.5,Sexta,False
+272,2026-10-03,Chat,Entrega,Tarde,16.4,Sim,4.0,16.4,Sábado,False
+273,2026-10-03,Chat,Troca/Devolução,Manhã,15.4,Sim,4.0,15.4,Sábado,False
+274,2026-10-03,Telefone,Cobrança,Tarde,21.6,Sim,5.0,21.6,Sábado,False
+275,2026-10-03,Telefone,Dúvida sobre produto,Noite,26.6,Sim,4.0,26.6,Sábado,False
+276,2026-10-03,Chat,Entrega,Noite,23.3,Sim,3.0,23.3,Sábado,False
+277,2026-10-03,Telefone,Troca/Devolução,Manhã,24.6,Sim,,24.6,Sábado,True
+278,2026-10-03,Chat,Entrega,Noite,19.2,Sim,3.0,19.2,Sábado,False
+279,2026-10-03,Chat,Troca/Devolução,Noite,17.7,Sim,5.0,17.7,Sábado,False
+280,2026-10-03,Telefone,Entrega,Tarde,22.5,Não,4.0,22.5,Sábado,False
+281,2026-10-03,Chat,Cobrança,Noite,15.1,Sim,4.0,15.1,Sábado,False
+282,2026-10-03,Chat,Entrega,Manhã,16.3,Sim,5.0,16.3,Sábado,False
+283,2026-10-04,Chat,Entrega,Tarde,14.4,Sim,5.0,14.4,Domingo,False
+284,2026-10-04,Chat,Entrega,Manhã,12.4,Sim,,12.4,Domingo,True
+285,2026-10-04,Telefone,Cobrança,Noite,19.1,Sim,,19.1,Domingo,True
+286,2026-10-04,Chat,Cancelamento,Noite,12.8,Sim,5.0,12.8,Domingo,False
+287,2026-10-04,Telefone,Cobrança,Tarde,12.2,Sim,5.0,12.2,Domingo,False
+288,2026-10-04,Chat,Cobrança,Manhã,18.9,Sim,3.0,18.9,Domingo,False
+289,2026-10-04,Chat,Entrega,Noite,12.3,Sim,5.0,12.3,Domingo,False
+290,2026-10-05,Telefone,Troca/Devolução,Noite,14.1,Sim,5.0,14.1,Segunda,False
+291,2026-10-05,Chat,Entrega,Tarde,14.6,Não,4.0,14.6,Segunda,False
+292,2026-10-05,Chat,Cobrança,Tarde,16.8,Sim,4.0,16.8,Segunda,False
+293,2026-10-05,Telefone,Dúvida sobre produto,Noite,22.2,Sim,4.0,22.2,Segunda,False
+294,2026-10-05,Chat,Cobrança,Manhã,11.0,Sim,4.0,11.0,Segunda,False
+295,2026-10-05,Telefone,Troca/Devolução,Tarde,23.2,Sim,,23.2,Segunda,True
+296,2026-10-05,Telefone,Entrega,Tarde,9.4,Sim,4.0,9.4,Segunda,False
+297,2026-10-05,Telefone,Entrega,Manhã,21.2,Sim,5.0,21.2,Segunda,False
+298,2026-10-05,Chat,Cancelamento,Tarde,4.5,Sim,5.0,4.5,Segunda,False
+299,2026-10-05,Chat,Dúvida sobre produto,Noite,7.3,Sim,3.0,7.3,Segunda,False
+300,2026-10-06,Chat,Entrega,Noite,27.0,Sim,,27.0,Terça,True
+301,2026-10-06,Chat,Entrega,Tarde,16.8,Sim,4.0,16.8,Terça,False
+302,2026-10-06,Chat,Dúvida sobre produto,Tarde,10.7,Sim,5.0,10.7,Terça,False
+303,2026-10-06,Telefone,Troca/Devolução,Manhã,8.7,Sim,5.0,8.7,Terça,False
+304,2026-10-06,Telefone,Cobrança,Tarde,20.7,Sim,4.0,20.7,Terça,False
+305,2026-10-06,Chat,Dúvida sobre produto,Tarde,18.4,Sim,5.0,18.4,Terça,False
+306,2026-10-06,Chat,Cobrança,Manhã,17.9,Sim,4.0,17.9,Terça,False
+307,2026-10-06,Telefone,Dúvida sobre produto,Manhã,24.6,Sim,3.0,24.6,Terça,False
+308,2026-10-07,Chat,Troca/Devolução,Noite,11.7,Sim,4.0,11.7,Quarta,False
+309,2026-10-07,Telefone,Cancelamento,Tarde,30.1,Sim,4.0,30.1,Quarta,False
+310,2026-10-07,Telefone,Entrega,Manhã,12.5,Não,3.0,12.5,Quarta,False
+311,2026-10-07,Chat,Troca/Devolução,Manhã,24.1,Sim,4.0,24.1,Quarta,False
+312,2026-10-07,Telefone,Dúvida sobre produto,Manhã,27.4,Sim,4.0,27.4,Quarta,False
+313,2026-10-08,Chat,Troca/Devolução,Noite,18.8,Sim,3.0,18.8,Quinta,False
+314,2026-10-08,Chat,Entrega,Manhã,2.0,Sim,4.0,2.0,Quinta,False
+315,2026-10-08,Chat,Cobrança,Tarde,17.0,Sim,4.0,17.0,Quinta,False
+316,2026-10-08,Chat,Cobrança,Tarde,7.5,Sim,5.0,7.5,Quinta,False
+317,2026-10-08,Telefone,Cancelamento,Noite,25.3,Sim,5.0,25.3,Quinta,False
+318,2026-10-08,Chat,Cobrança,Manhã,20.2,Sim,4.0,20.2,Quinta,False
+319,2026-10-09,Telefone,Dúvida sobre produto,Manhã,21.2,Sim,3.0,21.2,Sexta,False
+320,2026-10-09,Telefone,Cobrança,Tarde,24.1,Sim,5.0,24.1,Sexta,False
+321,2026-10-09,Chat,Dúvida sobre produto,Tarde,14.2,Sim,4.0,14.2,Sexta,False
+322,2026-10-09,Telefone,Entrega,Manhã,15.4,Sim,4.0,15.4,Sexta,False
+323,2026-10-09,Chat,Dúvida sobre produto,Manhã,4.4,Sim,5.0,4.4,Sexta,False
+324,2026-10-09,Telefone,Cancelamento,Manhã,13.8,Sim,4.0,13.8,Sexta,False
+325,2026-10-10,Telefone,Dúvida sobre produto,Manhã,10.4,Sim,,10.4,Sábado,True
+326,2026-10-10,Chat,Entrega,Manhã,16.3,Sim,5.0,16.3,Sábado,False
+327,2026-10-10,Telefone,Entrega,Tarde,24.1,Sim,4.0,24.1,Sábado,False
+328,2026-10-10,Chat,Troca/Devolução,Manhã,14.0,Sim,4.0,14.0,Sábado,False
+329,2026-10-10,Telefone,Entrega,Manhã,18.6,Não,5.0,18.6,Sábado,False
+330,2026-10-10,Telefone,Entrega,Manhã,25.5,Não,,25.5,Sábado,True
+331,2026-10-10,Chat,Dúvida sobre produto,Manhã,7.0,Sim,4.0,7.0,Sábado,False
+332,2026-10-10,Chat,Entrega,Tarde,5.0,Não,4.0,5.0,Sábado,False
+333,2026-10-11,Telefone,Dúvida sobre produto,Tarde,14.8,Sim,4.0,14.8,Domingo,False
+334,2026-10-11,Chat,Cancelamento,Tarde,16.5,Sim,4.0,16.5,Domingo,False
+335,2026-10-11,Chat,Cobrança,Manhã,8.3,Sim,5.0,8.3,Domingo,False
+336,2026-10-11,Chat,Entrega,Noite,11.2,Sim,4.0,11.2,Domingo,False
+337,2026-10-11,Chat,Cobrança,Manhã,4.7,Sim,4.0,4.7,Domingo,False
+338,2026-10-11,Telefone,Troca/Devolução,Tarde,16.7,Sim,4.0,16.7,Domingo,False
+339,2026-10-11,Telefone,Dúvida sobre produto,Tarde,13.7,Não,4.0,13.7,Domingo,False
+340,2026-10-11,Telefone,Entrega,Tarde,6.8,Sim,3.0,6.8,Domingo,False
+341,2026-10-11,Chat,Entrega,Tarde,11.9,Sim,5.0,11.9,Domingo,False
+342,2026-10-11,Telefone,Troca/Devolução,Tarde,9.8,Sim,,9.8,Domingo,True
+343,2026-10-12,Chat,Dúvida sobre produto,Tarde,14.7,Sim,4.0,14.7,Segunda,False
+344,2026-10-12,Telefone,Cobrança,Manhã,19.8,Sim,4.0,19.8,Segunda,False
+345,2026-10-12,Chat,Troca/Devolução,Tarde,16.7,Sim,4.0,16.7,Segunda,False
+346,2026-10-12,Chat,Cobrança,Tarde,8.8,Sim,,8.8,Segunda,True
+347,2026-10-12,Telefone,Entrega,Tarde,14.7,Sim,5.0,14.7,Segunda,False
+348,2026-10-12,Chat,Entrega,Manhã,8.7,Sim,5.0,8.7,Segunda,False
+349,2026-10-12,Chat,Troca/Devolução,Noite,12.7,Sim,,12.7,Segunda,True
+350,2026-10-13,Chat,Dúvida sobre produto,Manhã,17.2,Sim,3.0,17.2,Terça,False
+351,2026-10-13,Chat,Entrega,Tarde,,Sim,3.0,,Terça,False
+352,2026-10-13,Chat,Cobrança,Manhã,10.8,Não,,10.8,Terça,True
+353,2026-10-14,Chat,Troca/Devolução,Tarde,13.9,Sim,5.0,13.9,Quarta,False
+354,2026-10-14,Telefone,Dúvida sobre produto,Manhã,30.0,Sim,4.0,30.0,Quarta,False
+355,2026-10-14,Chat,Cobrança,Manhã,9.9,Sim,5.0,9.9,Quarta,False
+356,2026-10-14,Telefone,Cancelamento,Tarde,10.9,Sim,4.0,10.9,Quarta,False
+357,2026-10-14,Telefone,Troca/Devolução,Manhã,22.9,Sim,4.0,22.9,Quarta,False
+358,2026-10-14,Chat,Entrega,Tarde,8.3,Sim,,8.3,Quarta,True
+359,2026-10-14,Chat,Entrega,Noite,4.6,Sim,,4.6,Quarta,True
+360,2026-10-15,Chat,Entrega,Tarde,10.7,Sim,5.0,10.7,Quinta,False
+361,2026-10-15,Chat,Dúvida sobre produto,Noite,2.0,Sim,4.0,2.0,Quinta,False
+362,2026-10-15,Chat,Entrega,Manhã,9.9,Sim,4.0,9.9,Quinta,False
+363,2026-10-15,Chat,Cobrança,Tarde,3.4,Sim,5.0,3.4,Quinta,False
+364,2026-10-15,Chat,Cancelamento,Noite,11.9,Não,5.0,11.9,Quinta,False
+365,2026-10-15,Chat,Entrega,Tarde,2.0,Sim,5.0,2.0,Quinta,False
+366,2026-10-15,Chat,Dúvida sobre produto,Noite,22.4,Sim,5.0,22.4,Quinta,False
+367,2026-10-15,Telefone,Troca/Devolução,Manhã,16.8,Sim,4.0,16.8,Quinta,False
+368,2026-10-15,Telefone,Dúvida sobre produto,Tarde,19.8,Sim,4.0,19.8,Quinta,False
+369,2026-10-15,Chat,Cobrança,Noite,12.4,Sim,,12.4,Quinta,True
+370,2026-10-15,Telefone,Cobrança,Tarde,14.1,Sim,4.0,14.1,Quinta,False
+371,2026-10-15,Telefone,Entrega,Manhã,15.6,Não,3.0,15.6,Quinta,False
+372,2026-10-15,Telefone,Entrega,Noite,16.0,Sim,4.0,16.0,Quinta,False
+373,2026-10-15,Chat,Cancelamento,Tarde,18.6,Sim,4.0,18.6,Quinta,False
+374,2026-10-16,Telefone,Entrega,Manhã,24.5,Sim,5.0,24.5,Sexta,False
+375,2026-10-16,Telefone,Cobrança,Manhã,22.1,Não,4.0,22.1,Sexta,False
+376,2026-10-16,Chat,Troca/Devolução,Noite,12.1,Sim,4.0,12.1,Sexta,False
+377,2026-10-16,Chat,Cobrança,Manhã,15.4,Sim,5.0,15.4,Sexta,False
+378,2026-10-16,Telefone,Entrega,Tarde,20.7,Não,,20.7,Sexta,True
+379,2026-10-16,Chat,Entrega,Noite,12.9,Sim,4.0,12.9,Sexta,False
+380,2026-10-16,Telefone,Entrega,Tarde,29.4,Sim,4.0,29.4,Sexta,False
+381,2026-10-16,Chat,Troca/Devolução,Tarde,16.6,Sim,5.0,16.6,Sexta,False
+382,2026-10-16,Chat,Entrega,Tarde,15.1,Sim,5.0,15.1,Sexta,False
+383,2026-10-16,Chat,Cobrança,Manhã,20.5,Sim,4.0,20.5,Sexta,False
+384,2026-10-16,Telefone,Dúvida sobre produto,Manhã,19.6,Não,5.0,19.6,Sexta,False
+385,2026-10-16,Telefone,Dúvida sobre produto,Manhã,15.1,Sim,3.0,15.1,Sexta,False
+386,2026-10-16,Chat,Troca/Devolução,Tarde,13.0,Sim,5.0,13.0,Sexta,False
+387,2026-10-16,Chat,Cancelamento,Noite,14.9,Sim,4.0,14.9,Sexta,False
+388,2026-10-17,Chat,Troca/Devolução,Tarde,11.9,Sim,4.0,11.9,Sábado,False
+389,2026-10-17,Telefone,Entrega,Tarde,25.4,Sim,4.0,25.4,Sábado,False
+390,2026-10-17,Telefone,Entrega,Manhã,21.6,Sim,4.0,21.6,Sábado,False
+391,2026-10-17,Chat,Entrega,Tarde,17.2,Sim,5.0,17.2,Sábado,False
+392,2026-10-17,Chat,Troca/Devolução,Manhã,17.9,Sim,4.0,17.9,Sábado,False
+393,2026-10-17,Telefone,Cobrança,Tarde,30.6,Sim,5.0,30.6,Sábado,False
+394,2026-10-17,Chat,Entrega,Manhã,11.2,Não,5.0,11.2,Sábado,False
+395,2026-10-18,Chat,Troca/Devolução,Manhã,22.9,Não,4.0,22.9,Domingo,False
+396,2026-10-18,Telefone,Entrega,Tarde,15.9,Sim,4.0,15.9,Domingo,False
+397,2026-10-18,Chat,Entrega,Tarde,18.0,Sim,4.0,18.0,Domingo,False
+398,2026-10-18,Chat,Troca/Devolução,Manhã,17.0,Sim,3.0,17.0,Domingo,False
+399,2026-10-19,Telefone,Cobrança,Manhã,18.8,Sim,3.0,18.8,Segunda,False
+400,2026-10-19,Telefone,Entrega,Manhã,21.9,Sim,5.0,21.9,Segunda,False
+401,2026-10-19,Telefone,Troca/Devolução,Manhã,,Sim,4.0,,Segunda,False
+402,2026-10-19,Chat,Dúvida sobre produto,Tarde,13.5,Não,3.0,13.5,Segunda,False
+403,2026-10-19,Chat,Cobrança,Manhã,7.1,Não,4.0,7.1,Segunda,False
+404,2026-10-20,Telefone,Cobrança,Tarde,21.9,Sim,,21.9,Terça,True
+405,2026-10-20,Chat,Cobrança,Manhã,19.7,Sim,4.0,19.7,Terça,False
+406,2026-10-20,Telefone,Dúvida sobre produto,Tarde,,Sim,5.0,,Terça,False
+407,2026-10-20,Telefone,Troca/Devolução,Manhã,21.1,Sim,5.0,21.1,Terça,False
+408,2026-10-20,Telefone,Cancelamento,Manhã,25.2,Sim,,25.2,Terça,True
+409,2026-10-20,Chat,Dúvida sobre produto,Manhã,11.8,Sim,4.0,11.8,Terça,False
+410,2026-10-20,Telefone,Cancelamento,Noite,13.3,Sim,3.0,13.3,Terça,False
+411,2026-10-20,Chat,Cobrança,Tarde,14.8,Sim,,14.8,Terça,True
+412,2026-10-20,Chat,Cobrança,Tarde,19.9,Não,,19.9,Terça,True
+413,2026-10-20,Telefone,Cobrança,Tarde,25.7,Sim,5.0,25.7,Terça,False
+414,2026-10-20,Telefone,Cancelamento,Manhã,21.6,Sim,4.0,21.6,Terça,False
+415,2026-10-21,Telefone,Cobrança,Tarde,15.6,Sim,5.0,15.6,Quarta,False
+416,2026-10-21,Chat,Entrega,Tarde,16.9,Sim,4.0,16.9,Quarta,False
+417,2026-10-21,Chat,Entrega,Noite,2.0,Não,5.0,2.0,Quarta,False
+418,2026-10-21,Chat,Entrega,Noite,10.7,Sim,4.0,10.7,Quarta,False
+419,2026-10-21,Chat,Cobrança,Manhã,13.0,Sim,4.0,13.0,Quarta,False
+420,2026-10-21,Chat,Entrega,Tarde,15.0,Sim,3.0,15.0,Quarta,False
+421,2026-10-21,Chat,Entrega,Tarde,,Sim,5.0,,Quarta,False
+422,2026-10-21,Chat,Dúvida sobre produto,Noite,13.6,Não,5.0,13.6,Quarta,False
+423,2026-10-21,Telefone,Cancelamento,Manhã,23.8,Sim,4.0,23.8,Quarta,False
+424,2026-10-21,Chat,Entrega,Manhã,14.4,Sim,,14.4,Quarta,True
+425,2026-10-21,Chat,Cobrança,Manhã,10.8,Não,4.0,10.8,Quarta,False
+426,2026-10-22,Chat,Entrega,Manhã,7.1,Sim,4.0,7.1,Quinta,False
+427,2026-10-22,Chat,Dúvida sobre produto,Tarde,20.7,Sim,,20.7,Quinta,True
+428,2026-10-22,Telefone,Dúvida sobre produto,Noite,10.5,Sim,4.0,10.5,Quinta,False
+429,2026-10-22,Chat,Troca/Devolução,Tarde,20.5,Não,3.0,20.5,Quinta,False
+430,2026-10-22,Chat,Entrega,Noite,25.6,Sim,4.0,25.6,Quinta,False
+431,2026-10-22,Chat,Cobrança,Tarde,20.1,Sim,5.0,20.1,Quinta,False
+432,2026-10-23,Telefone,Cancelamento,Tarde,16.8,Sim,3.0,16.8,Sexta,False
+433,2026-10-23,Telefone,Entrega,Tarde,32.0,Sim,,32.0,Sexta,True
+434,2026-10-23,Telefone,Entrega,Tarde,20.3,Não,4.0,20.3,Sexta,False
+435,2026-10-23,Telefone,Cancelamento,Tarde,17.1,Sim,5.0,17.1,Sexta,False
+436,2026-10-23,Telefone,Dúvida sobre produto,Tarde,129.0,Sim,5.0,,Sexta,False
+437,2026-10-23,Chat,Entrega,Tarde,16.8,Sim,3.0,16.8,Sexta,False
+438,2026-10-23,Telefone,Entrega,Tarde,23.4,Sim,5.0,23.4,Sexta,False
+439,2026-10-24,Chat,Dúvida sobre produto,Manhã,19.4,Sim,4.0,19.4,Sábado,False
+440,2026-10-24,Telefone,Troca/Devolução,Manhã,25.0,Sim,4.0,25.0,Sábado,False
+441,2026-10-24,Telefone,Cobrança,Tarde,25.0,Sim,4.0,25.0,Sábado,False
+442,2026-10-24,Telefone,Entrega,Tarde,19.8,Sim,3.0,19.8,Sábado,False
+443,2026-10-24,Chat,Dúvida sobre produto,Tarde,18.7,Sim,5.0,18.7,Sábado,False
+444,2026-10-24,Chat,Entrega,Tarde,11.5,Sim,,11.5,Sábado,True
+445,2026-10-24,Telefone,Entrega,Tarde,15.5,Sim,,15.5,Sábado,True
+446,2026-10-24,Telefone,Entrega,Manhã,16.3,Sim,4.0,16.3,Sábado,False
+447,2026-10-25,Telefone,Entrega,Manhã,16.3,Sim,,16.3,Domingo,True
+448,2026-10-25,Chat,Troca/Devolução,Tarde,5.9,Sim,5.0,5.9,Domingo,False
+449,2026-10-25,Chat,Entrega,Manhã,10.8,Não,4.0,10.8,Domingo,False
+450,2026-10-25,Chat,Cobrança,Tarde,21.9,Sim,3.0,21.9,Domingo,False
+451,2026-10-25,Chat,Cobrança,Tarde,12.7,Sim,4.0,12.7,Domingo,False
+452,2026-10-26,Telefone,Dúvida sobre produto,Tarde,150.0,Sim,4.0,,Segunda,False
+453,2026-10-26,Telefone,Dúvida sobre produto,Tarde,25.2,Sim,5.0,25.2,Segunda,False
+454,2026-10-26,Telefone,Cobrança,Tarde,24.9,Sim,4.0,24.9,Segunda,False
+455,2026-10-26,Telefone,Dúvida sobre produto,Tarde,19.5,Sim,5.0,19.5,Segunda,False
+456,2026-10-26,Telefone,Troca/Devolução,Tarde,15.9,Sim,5.0,15.9,Segunda,False
+457,2026-10-26,Telefone,Cobrança,Tarde,18.8,Sim,4.0,18.8,Segunda,False
+458,2026-10-26,Telefone,Cobrança,Manhã,11.2,Sim,5.0,11.2,Segunda,False
+459,2026-10-27,Chat,Cancelamento,Manhã,17.9,Sim,3.0,17.9,Terça,False
+460,2026-10-27,Chat,Entrega,Tarde,13.0,Não,4.0,13.0,Terça,False
+461,2026-10-27,Chat,Troca/Devolução,Manhã,19.4,Sim,5.0,19.4,Terça,False
+462,2026-10-27,Telefone,Cobrança,Tarde,15.8,Não,4.0,15.8,Terça,False
+463,2026-10-27,Chat,Entrega,Tarde,7.3,Sim,5.0,7.3,Terça,False
+464,2026-10-27,Chat,Troca/Devolução,Noite,14.0,Não,3.0,14.0,Terça,False
+465,2026-10-27,Chat,Dúvida sobre produto,Tarde,12.2,Sim,5.0,12.2,Terça,False
+466,2026-10-27,Telefone,Troca/Devolução,Tarde,14.6,Sim,4.0,14.6,Terça,False
+467,2026-10-28,Telefone,Troca/Devolução,Manhã,24.2,Sim,4.0,24.2,Quarta,False
+468,2026-10-28,Chat,Entrega,Manhã,15.8,Sim,3.0,15.8,Quarta,False
+469,2026-10-28,Chat,Cobrança,Manhã,14.7,Sim,5.0,14.7,Quarta,False
+470,2026-10-28,Telefone,Cobrança,Tarde,20.8,Sim,2.0,20.8,Quarta,False
+471,2026-10-28,Telefone,Cobrança,Tarde,17.0,Sim,3.0,17.0,Quarta,False
+472,2026-10-28,Telefone,Troca/Devolução,Manhã,15.7,Sim,3.0,15.7,Quarta,False
+473,2026-10-28,Chat,Cobrança,Noite,20.0,Sim,3.0,20.0,Quarta,False
+474,2026-10-28,Telefone,Cancelamento,Tarde,19.5,Não,5.0,19.5,Quarta,False
+475,2026-10-28,Chat,Entrega,Noite,21.1,Sim,5.0,21.1,Quarta,False
+476,2026-10-29,Chat,Cobrança,Noite,19.7,Sim,4.0,19.7,Quinta,False
+477,2026-10-29,Telefone,Cobrança,Tarde,22.8,Não,5.0,22.8,Quinta,False
+478,2026-10-29,Telefone,Cobrança,Noite,,Sim,3.0,,Quinta,False
+479,2026-10-29,Chat,Troca/Devolução,Tarde,18.2,Sim,,18.2,Quinta,True
+480,2026-10-29,Chat,Cancelamento,Noite,23.0,Não,3.0,23.0,Quinta,False
+481,2026-10-29,Telefone,Entrega,Noite,19.7,Sim,5.0,19.7,Quinta,False
+482,2026-10-29,Chat,Entrega,Noite,20.1,Sim,5.0,20.1,Quinta,False
+483,2026-10-29,Telefone,Entrega,Manhã,18.0,Sim,5.0,18.0,Quinta,False
+484,2026-10-30,Chat,Cobrança,Tarde,17.1,Sim,4.0,17.1,Sexta,False
+485,2026-10-30,Chat,Dúvida sobre produto,Noite,10.5,Não,5.0,10.5,Sexta,False
+486,2026-10-30,Telefone,Cobrança,Manhã,16.4,Sim,,16.4,Sexta,True
+487,2026-10-30,Chat,Entrega,Manhã,13.0,Sim,3.0,13.0,Sexta,False
+488,2026-10-30,Telefone,Entrega,Tarde,19.0,Sim,4.0,19.0,Sexta,False
+489,2026-10-30,Chat,Dúvida sobre produto,Noite,10.4,Sim,5.0,10.4,Sexta,False
+490,2026-10-30,Telefone,Cobrança,Noite,19.0,Sim,3.0,19.0,Sexta,False
+491,2026-10-30,Chat,Dúvida sobre produto,Noite,11.7,Sim,,11.7,Sexta,True
+492,2026-10-31,Chat,Cobrança,Manhã,13.0,Sim,5.0,13.0,Sábado,False
+493,2026-10-31,Telefone,Cobrança,Noite,18.1,Sim,5.0,18.1,Sábado,False
+494,2026-10-31,Chat,Dúvida sobre produto,Manhã,16.1,Sim,4.0,16.1,Sábado,False
+495,2026-10-31,Chat,Cobrança,Tarde,9.7,Sim,5.0,9.7,Sábado,False
+496,2026-10-31,Telefone,Dúvida sobre produto,Noite,11.5,Sim,5.0,11.5,Sábado,False
+497,2026-10-31,Telefone,Entrega,Tarde,19.1,Não,3.0,19.1,Sábado,False
+498,2026-10-31,Telefone,Troca/Devolução,Manhã,13.4,Sim,4.0,13.4,Sábado,False
+499,2026-10-31,Chat,Cobrança,Tarde,14.0,Sim,4.0,14.0,Sábado,False
+500,2026-10-31,Chat,Entrega,Tarde,23.5,Sim,,23.5,Sábado,True
