@@ -1,13 +1,5 @@
 # Desafio 02 — Central de atendimento: chat ou telefone?
 
-<!--
-DEPOIS DE CRIAR O REPOSITÓRIO NO GITHUB:
-1) Troque SEU-USUARIO e NOME-DO-REPOSITORIO abaixo.
-2) Apague as linhas "<!--" e "-->" que envolvem o botão para ele aparecer.
-
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU-USUARIO/NOME-DO-REPOSITORIO/blob/main/desafio02_central_atendimento.ipynb)
--->
-
 > Base **fictícia** de atendimentos de uma central de loja (chat e telefone), de setembro e outubro de 2026, fornecida pela trilha.
 
 **Equipe:** Ruan Patrick Diniz
@@ -57,7 +49,7 @@ Você precisa do [Python](https://www.python.org/downloads/) 3.10 ou mais novo.
 1. Baixe o repositório (botão **Code → Download ZIP**, e descompacte) ou use:
 
    ```
-   git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+   git clone https://github.com/ruanzito12/desafio02-central-atendimento.git
    ```
 
 2. Abra o terminal **dentro da pasta do projeto** e instale as bibliotecas:
@@ -81,8 +73,8 @@ Você precisa do [Python](https://www.python.org/downloads/) 3.10 ou mais novo.
 Em uma célula nova, no começo de um notebook do Colab, rode:
 
 ```
-!git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
-%cd NOME-DO-REPOSITORIO
+!git clone https://github.com/ruanzito12/desafio02-central-atendimento.git
+%cd desafio02-central-atendimento
 ```
 
 Depois abra `desafio02_central_atendimento.ipynb` e use **Ambiente de execução → Executar tudo**.
